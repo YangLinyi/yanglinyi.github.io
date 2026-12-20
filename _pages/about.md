@@ -54,13 +54,17 @@ If you are looking for research positions, please do not hesitate to contact me 
 
 - MSC Students:
 
+  Cixian Huang (Xiamen University 厦门大学)
+
+  Tian Tan (South China Agricultural University 华南农业大学)
+
+  Jianbiao He (SUSTech 南科大; co-supervised)
+
   Junhao Ma (SUSTech 南科大)
 
   Lang Yang (South China University of Technology 华南理工大学)
 
   Jinda Liu (Jilin University 吉林大学)
-
-  Yiming Zeng (The Dalian University of Technology 大连理工大学)
 
 - Research Assistants:
 
