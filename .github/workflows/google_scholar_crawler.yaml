@@ -1,29 +1,83 @@
 name: Get Citation Data
 
-on: 
- page_build: 
- schedule:
-  - cron:  '0 8 * * *'
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 8 * * *'
+  page_build:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: google-scholar-stats
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-    - uses: actions/checkout@v2
-    - name: Install Reqs
-      run: |
-        sudo apt-get install python3-setuptools
-    - name: Run
-      run: |
-        cd ./google_scholar_crawler
-        pip3 install -r requirements.txt
-        python3 main.py
-        cd ./results
-        git init
-        git config --local user.name "${GITHUB_ACTOR}"
-        export remote_repo="https://${GITHUB_ACTOR}:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"
-        git add *.json
-        git commit -m "Updated Citation Data"
-        git push "${remote_repo}" HEAD:google-scholar-stats --force
-      env: 
-        GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID }}
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: google_scholar_crawler/requirements.txt
+      - name: Install crawler dependencies
+        run: python -m pip install -r google_scholar_crawler/requirements.txt
+
+      - name: Check out the last published stats
+        uses: actions/checkout@v6
+        with:
+          ref: google-scholar-stats
+          path: stats
+
+      - name: Fetch Google Scholar profile
+        env:
+          SCHOLAR_USER_ID: ${{ secrets.GOOGLE_SCHOLAR_ID }}
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
+        run: |
+          python google_scholar_crawler/main.py --max-pages 5 \
+            --fallback-file stats/gs_data.json --fail-on-fallback \
+            --output "$RUNNER_TEMP/gs_data.json"
+
+      - name: Validate profile and generate the homepage badge
+        shell: python
+        run: |
+          import json
+          import os
+          from pathlib import Path
+
+          stats = Path("stats/gs_data.json")
+          previous = json.loads(stats.read_text())
+          data = json.loads((Path(os.environ["RUNNER_TEMP"]) / stats.name).read_text())
+          author = data["user_id"]
+          if author != (previous.get("user_id") or previous["scholar_id"]):
+              raise SystemExit("Scholar author changed. Check GOOGLE_SCHOLAR_ID.")
+          count = data["citedby"]
+          if type(count) is not int or count <= 0 or not data["publications"]:
+              raise SystemExit("Invalid citation data. Keeping the previous stats.")
+
+          # The website uses author:paper keys. Prefer fresh rows over cached rows.
+          papers = data["publications"]
+          for key in list(papers):
+              if ":" not in key:
+                  papers[f"{author}:{key}"] = papers.pop(key)
+          data.update(scholar_id=author, name=data["scholar_name"], updated=data["fetched_at"])
+          badge = {"schemaVersion": 1, "label": "citations", "message": str(count)}
+          stats.write_text(json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True) + "\n")
+          stats.with_name("gs_data_shieldsio.json").write_text(json.dumps(badge) + "\n")
+          print(f'{count} citations, {len(papers)} papers via {data["source_backend"]}')
+
+      - name: Publish both JSON files
+        working-directory: stats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- gs_data.json gs_data_shieldsio.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update Google Scholar citations"
+          git push origin HEAD:google-scholar-stats
