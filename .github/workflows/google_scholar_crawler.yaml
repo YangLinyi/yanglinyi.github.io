@@ -2,10 +2,7 @@ name: Get Citation Data
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '0 8 * * *'
-  page_build:
-
+  
 permissions:
   contents: write
 
