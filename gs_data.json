@@ -1,11 +1,11 @@
 {
-  "citedby": 15079,
-  "citedby5y": 14930,
-  "fetched_at": "2026-12-20T07:45:02Z",
+  "citedby": 15143,
+  "citedby5y": 14989,
+  "fetched_at": "2026-12-22T08:00:18Z",
   "hindex": 35,
   "hindex5y": 35,
-  "i10index": 56,
-  "i10index5y": 55,
+  "i10index": 55,
+  "i10index5y": 54,
   "name": "Linyi Yang",
   "profile_url": "https://scholar.google.com/citations?user=go3sFxcAAAAJ&hl=en",
   "publications": {
@@ -20,7 +20,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:08ZZubdj9fEC": {
-      "num_citations": 123,
+      "num_citations": 124,
       "title": "OpenR: An Open Source Framework for Advanced Reasoning with Large Language Models",
       "year": 2024
     },
@@ -30,7 +30,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:1yQoGdGgb4wC": {
-      "num_citations": 176,
+      "num_citations": 175,
       "title": "DeepReview: Improving LLM-based Paper Review with Human-like Deep Thinking Process",
       "year": 2025
     },
@@ -40,7 +40,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:3s1wT3WcHBgC": {
-      "num_citations": 681,
+      "num_citations": 686,
       "title": "Fast-detectgpt: Efficient zero-shot detection of machine-generated text via conditional probability curvature",
       "year": 2024
     },
@@ -60,7 +60,7 @@
       "year": 2017
     },
     "go3sFxcAAAAJ:4fKUyHm3Qg0C": {
-      "num_citations": 227,
+      "num_citations": 228,
       "title": "CycleResearcher: Improving Automated Research via Automated Review",
       "year": 2025
     },
@@ -95,7 +95,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:DUooU5lO8OsC": {
-      "num_citations": 380,
+      "num_citations": 384,
       "title": "Culturellm: Incorporating cultural differences into large language models",
       "year": 2024
     },
@@ -120,7 +120,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:ILKRHgRFtOwC": {
-      "num_citations": 218,
+      "num_citations": 219,
       "title": "Memento: Fine-tuning llm agents without fine-tuning llms",
       "year": 2025
     },
@@ -184,12 +184,12 @@
       "year": 2021
     },
     "go3sFxcAAAAJ:QYdC8u9Cj1oC": {
-      "num_citations": 126,
+      "num_citations": 140,
       "title": "Rema: Learning to meta-think for LLMs with multi-agent reinforcement learning",
       "year": 2026
     },
     "go3sFxcAAAAJ:RGFaLdJalmkC": {
-      "num_citations": 604,
+      "num_citations": 606,
       "title": "Promptbench: Towards evaluating the robustness of large language models on adversarial prompts",
       "year": 2023
     },
@@ -219,7 +219,7 @@
       "year": 2023
     },
     "go3sFxcAAAAJ:TFP_iSt0sucC": {
-      "num_citations": 521,
+      "num_citations": 522,
       "title": "PandaLM: An Automatic Evaluation Benchmark for LLM Instruction Tuning Optimization",
       "year": 2024
     },
@@ -229,7 +229,7 @@
       "year": 2020
     },
     "go3sFxcAAAAJ:URolC5Kub84C": {
-      "num_citations": 7,
+      "num_citations": 8,
       "title": "Masked conditional variational autoencoders for chromosome straightening",
       "year": 2023
     },
@@ -239,7 +239,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:WA5NYHcadZ8C": {
-      "num_citations": 298,
+      "num_citations": 299,
       "title": "Detoxifying Large Language Models via Knowledge Editing",
       "year": 2024
     },
@@ -284,7 +284,7 @@
       "year": 2024
     },
     "go3sFxcAAAAJ:_xSYboBqXhAC": {
-      "num_citations": 108,
+      "num_citations": 109,
       "title": "LLMs with Chain-of-Thought are Non-Causal Reasoners",
       "year": 2025
     },
@@ -309,7 +309,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:dfsIfKJdRG4C": {
-      "num_citations": 7472,
+      "num_citations": 7506,
       "title": "A survey on evaluation of large language models",
       "year": 2023
     },
@@ -318,17 +318,13 @@
       "title": "NumHTML: Numeric-Oriented Hierarchical Transformer Model for Multi-task Financial Forecasting",
       "year": 2022
     },
-    "go3sFxcAAAAJ:fFSKOagxvKUC": {
-      "num_citations": 13,
-      "title": "Rema: Learning to meta-think for llms with multi-agent reinforcement learning, 2025"
-    },
     "go3sFxcAAAAJ:g3aElNc5_aQC": {
       "num_citations": 24,
       "title": "How far are AI scientists from changing the world?",
       "year": 2025
     },
     "go3sFxcAAAAJ:geHnlv5EZngC": {
-      "num_citations": 375,
+      "num_citations": 376,
       "title": "Promptrobust: Towards evaluating the robustness of large language models on adversarial prompts",
       "year": 2023
     },
@@ -368,7 +364,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:qUcmZB5y_30C": {
-      "num_citations": 258,
+      "num_citations": 259,
       "title": "USB: A Unified Semi-supervised Learning Benchmark for Classification",
       "year": 2022
     },
@@ -383,7 +379,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:t7zJ5fGR-2UC": {
-      "num_citations": 514,
+      "num_citations": 518,
       "title": "Survey on Factuality in Large Language Models",
       "year": 2025
     },
@@ -398,12 +394,12 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:u9iWguZQMMsC": {
-      "num_citations": 311,
+      "num_citations": 313,
       "title": "Mage: Machine-generated text detection in the wild",
       "year": 2024
     },
     "go3sFxcAAAAJ:uWQEDVKXjbEC": {
-      "num_citations": 150,
+      "num_citations": 152,
       "title": "CulturePark: Boosting Cross-cultural Understanding in Large Language Models",
       "year": 2024
     },
@@ -413,7 +409,7 @@
       "year": 2023
     },
     "go3sFxcAAAAJ:vRqMK49ujn8C": {
-      "num_citations": 34,
+      "num_citations": 35,
       "title": "Locking Down the Finetuned LLMs Safety",
       "year": 2024
     },
@@ -428,7 +424,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:zLWjf1WUPmwC": {
-      "num_citations": 227,
+      "num_citations": 228,
       "title": "Deep research agents: A systematic examination and roadmap",
       "year": 2025
     },
@@ -446,6 +442,6 @@
   "scholar_id": "go3sFxcAAAAJ",
   "scholar_name": "Linyi Yang",
   "source_backend": "direct-html",
-  "updated": "2026-12-20T07:45:02Z",
+  "updated": "2026-12-22T08:00:18Z",
   "user_id": "go3sFxcAAAAJ"
 }
