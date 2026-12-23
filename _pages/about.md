@@ -56,17 +56,17 @@ If you are looking for research positions, please do not hesitate to contact me 
 
 - MSC Students:
 
-  Jianbiao He (27Fall, SUSTech 南科大; co-supervised)
+  Jianbiao He (SUSTech 南科大, 27Fall; co-supervised)
 
-  Cixian Huang (27Fall, Xiamen University 厦门大学)
+  Cixian Huang (Xiamen University, 厦门大学, 27Fall)
 
-  Tian Tan (27Fall, South China Agricultural University 华南农业大学)
+  Tian Tan (South China Agricultural University 华南农业大学, 27Fall))
 
-  Jinda Liu (26Fall, Jilin University 吉林大学)
+  Jinda Liu (Jilin University 吉林大学, 26Fall)
 
-  Junhao Ma (25Fall, SUSTech 南科大)
+  Junhao Ma (SUSTech 南科大, 25Fall)
 
-  Lang Yang (25Fall, South China University of Technology 华南理工大学)
+  Lang Yang (South China University of Technology 华南理工大学, 25Fall)
 
 - Research Assistants:
 
@@ -86,7 +86,7 @@ If you are looking for research positions, please do not hesitate to contact me 
   
   Guanghao Jin (RA, Outcome: **ACL Findings*1**)
   
-  Yuhao Wang (RA, Outcome: **ICML*1**,**ICLR*1**)
+  Yuhao Wang (RA, Outcome: **1 ICML**,**1 ICLR**)
   
   Qi Zhang (RA, Admission: Oxford University 牛津大学)
 
