@@ -18,7 +18,9 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I was fortunate to be supervised by Prof. Jun Wang (UCL), Prof. Barry Smyth (UCD), and Prof. Yue Zhang (Westlake). I served as an **Area Chair** at NeurIPS, ICLR, ICML, ACL, AAAI, and EMNLP, and an **Associate Editor** at the Special Issue on TIST. I have published several influential papers at top-tier conferences and have been featured by Hugging Face and social media multiple times, with a total citation: <a href='https://scholar.google.com/citations?user=go3sFxcAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>. Our group now has 5 GPU servers equipped with 40 GPU cards, including 3 RTX5090 8-card GPU servers  and 2 Pro5000 8-card GPU servers.
+I was fortunate to be supervised by Prof. Jun Wang (UCL), Prof. Barry Smyth (UCD), and Prof. Yue Zhang (Westlake). I served as an **Area Chair** at NeurIPS, ICLR, ICML, ACL, AAAI, and EMNLP, and an **Associate Editor** at the Special Issue on TIST. I have published several influential papers at top-tier conferences and have been featured by Hugging Face and social media multiple times, with a total citation: <a href='https://scholar.google.com/citations?user=go3sFxcAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>. 
+
+**Our group has 5 GPU servers with 40 cards, including 3 RTX5090 8-card GPU servers  and 2 Pro5000 8-card GPU servers.**
 
 My research interests are building AI co-scientists and designing **open-ended curiosity-driven exploration-based** methods. Previously, I designed the first LLM-based Research-Review-Refinement process by using reinforcement learning, namely CycleResearcher [ICLR, 2025], and the first deep-research-based AI review framework, DeepReview [ACL, 2025]. I contributed a first-of-its-kind collaborative learning framework for large and Small Language Models, achieving state-of-the-art OOD testing results [ICLR, 2024]. Before ChatGPT, I built the first large-scale out-of-distribution natural language understanding dataset, namely GLUE-X [ACL, 2023]. I pre-trained a large-scale graph recurrent network instead of using transformers [TPAMI, 2025]. Currently, I am interested in **AI for Research and AI for Science**.
 
@@ -54,17 +56,17 @@ If you are looking for research positions, please do not hesitate to contact me 
 
 - MSC Students:
 
-  Cixian Huang (Xiamen University 厦门大学)
+  Jianbiao He (27Fall, SUSTech 南科大; co-supervised)
 
-  Tian Tan (South China Agricultural University 华南农业大学)
+  Cixian Huang (27Fall, Xiamen University 厦门大学)
 
-  Jianbiao He (SUSTech 南科大; co-supervised)
+  Tian Tan (27Fall, South China Agricultural University 华南农业大学)
 
-  Junhao Ma (SUSTech 南科大)
+  Jinda Liu (26Fall, Jilin University 吉林大学)
 
-  Lang Yang (South China University of Technology 华南理工大学)
+  Junhao Ma (25Fall, SUSTech 南科大)
 
-  Jinda Liu (Jilin University 吉林大学)
+  Lang Yang (25Fall, South China University of Technology 华南理工大学)
 
 - Research Assistants:
 
@@ -80,11 +82,11 @@ If you are looking for research positions, please do not hesitate to contact me 
 
   Zihan Wang (RA, Admission: Tsinghua University (Shenzhen); Outcome: **ACL Findings*1**)
 
-  Xinyu Zhou (RA, Admission: Hong Kong University; Outcome: **NeurIPS Submission*1**)
+  Xinyu Zhou (RA, Admission: Hong Kong University; Outcome: **ICLR*1**)
   
   Guanghao Jin (RA, Outcome: **ACL Findings*1**)
   
-  Yuhao Wang (RA, Outcome: **ICML*1**)
+  Yuhao Wang (RA, Outcome: **ICML*1**,**ICLR*1**)
   
   Qi Zhang (RA, Admission: Oxford University 牛津大学)
 
