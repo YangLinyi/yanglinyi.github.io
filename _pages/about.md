@@ -18,7 +18,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I was fortunate to be supervised by Prof. Jun Wang (UCL), Prof. Barry Smyth (UCD), and Prof. Yue Zhang (Westlake). I served as an **Area Chair** at NeurIPS, ICLR, ICML, ACL, AAAI, and EMNLP, and an **Associate Editor** at the Special Issue on TIST. I have published several influential papers at top-tier conferences and have been featured by Hugging Face and social media multiple times, with a total citation: <a href='https://scholar.google.com/citations?user=go3sFxcAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>. 
+I was fortunate to be supervised by Prof. Jun Wang (UCL), Prof. Barry Smyth (UCD), and Prof. Yue Zhang (Westlake). I served as an **Area Chair** at NeurIPS/ICLR/ICML/ACL/AAAI/EMNLP, a review editor at **Nature Machine Intelligence**, and an **Associate Editor** at the Special Issue on TIST. I have published several influential papers at top-tier conferences and have been featured by Hugging Face and social media multiple times, with a total citation: <a href='https://scholar.google.com/citations?user=go3sFxcAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>. 
 
 **Our group has 5 GPU servers with 40 cards.**
 
