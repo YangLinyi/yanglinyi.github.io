@@ -1,7 +1,7 @@
 {
-  "citedby": 15143,
-  "citedby5y": 14989,
-  "fetched_at": "2026-12-23T08:00:16Z",
+  "citedby": 15213,
+  "citedby5y": 15057,
+  "fetched_at": "2026-12-26T08:00:17Z",
   "hindex": 35,
   "hindex5y": 35,
   "i10index": 55,
@@ -40,7 +40,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:3s1wT3WcHBgC": {
-      "num_citations": 686,
+      "num_citations": 691,
       "title": "Fast-detectgpt: Efficient zero-shot detection of machine-generated text via conditional probability curvature",
       "year": 2024
     },
@@ -80,7 +80,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:9vf0nzSNQJEC": {
-      "num_citations": 48,
+      "num_citations": 49,
       "title": "Cofca: A Step-Wise Counterfactual Multi-hop QA benchmark",
       "year": 2025
     },
@@ -90,12 +90,12 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:DJbcl8HfkQkC": {
-      "num_citations": 4,
+      "num_citations": 5,
       "title": "Induction head toxicity mechanistically explains repetition curse in large language models",
       "year": 2025
     },
     "go3sFxcAAAAJ:DUooU5lO8OsC": {
-      "num_citations": 384,
+      "num_citations": 386,
       "title": "Culturellm: Incorporating cultural differences into large language models",
       "year": 2024
     },
@@ -110,7 +110,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:HoB7MX3m0LUC": {
-      "num_citations": 91,
+      "num_citations": 92,
       "title": "MAEC: A Multimodal Aligned Earnings Conference Call Dataset for Financial Risk Prediction",
       "year": 2020
     },
@@ -120,7 +120,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:ILKRHgRFtOwC": {
-      "num_citations": 219,
+      "num_citations": 223,
       "title": "Memento: Fine-tuning llm agents without fine-tuning llms",
       "year": 2025
     },
@@ -135,7 +135,7 @@
       "year": 2022
     },
     "go3sFxcAAAAJ:J_g5lzvAfSwC": {
-      "num_citations": 429,
+      "num_citations": 432,
       "title": "On the robustness of chatgpt: An adversarial and out-of-distribution perspective",
       "year": 2023
     },
@@ -184,12 +184,12 @@
       "year": 2021
     },
     "go3sFxcAAAAJ:QYdC8u9Cj1oC": {
-      "num_citations": 140,
+      "num_citations": 141,
       "title": "Rema: Learning to meta-think for LLMs with multi-agent reinforcement learning",
       "year": 2026
     },
     "go3sFxcAAAAJ:RGFaLdJalmkC": {
-      "num_citations": 606,
+      "num_citations": 609,
       "title": "Promptbench: Towards evaluating the robustness of large language models on adversarial prompts",
       "year": 2023
     },
@@ -219,7 +219,7 @@
       "year": 2023
     },
     "go3sFxcAAAAJ:TFP_iSt0sucC": {
-      "num_citations": 522,
+      "num_citations": 523,
       "title": "PandaLM: An Automatic Evaluation Benchmark for LLM Instruction Tuning Optimization",
       "year": 2024
     },
@@ -239,7 +239,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:WA5NYHcadZ8C": {
-      "num_citations": 299,
+      "num_citations": 300,
       "title": "Detoxifying Large Language Models via Knowledge Editing",
       "year": 2024
     },
@@ -279,12 +279,12 @@
       "year": 2023
     },
     "go3sFxcAAAAJ:_axFR9aDTf0C": {
-      "num_citations": 13,
+      "num_citations": 14,
       "title": "XRDMatch: a semi-supervised learning framework to efficiently discover room temperature lithium superionic conductors",
       "year": 2024
     },
     "go3sFxcAAAAJ:_xSYboBqXhAC": {
-      "num_citations": 109,
+      "num_citations": 110,
       "title": "LLMs with Chain-of-Thought are Non-Causal Reasoners",
       "year": 2025
     },
@@ -309,7 +309,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:dfsIfKJdRG4C": {
-      "num_citations": 7506,
+      "num_citations": 7540,
       "title": "A survey on evaluation of large language models",
       "year": 2023
     },
@@ -324,7 +324,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:geHnlv5EZngC": {
-      "num_citations": 376,
+      "num_citations": 381,
       "title": "Promptrobust: Towards evaluating the robustness of large language models on adversarial prompts",
       "year": 2023
     },
@@ -354,12 +354,12 @@
       "year": 2023
     },
     "go3sFxcAAAAJ:lmc2jWPfTJgC": {
-      "num_citations": 28,
+      "num_citations": 31,
       "title": "Causal Sufficiency and Necessity Improves Chain-of-Thought Reasoning",
       "year": 2025
     },
     "go3sFxcAAAAJ:mlAyqtXpCwEC": {
-      "num_citations": 2,
+      "num_citations": 3,
       "title": "KnowDR-REC: Auditing Knowledge-Conditioned Visual Grounding in Referring Expression Comprehension",
       "year": 2026
     },
@@ -379,7 +379,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:t7zJ5fGR-2UC": {
-      "num_citations": 518,
+      "num_citations": 517,
       "title": "Survey on Factuality in Large Language Models",
       "year": 2025
     },
@@ -394,7 +394,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:u9iWguZQMMsC": {
-      "num_citations": 313,
+      "num_citations": 316,
       "title": "Mage: Machine-generated text detection in the wild",
       "year": 2024
     },
@@ -442,6 +442,6 @@
   "scholar_id": "go3sFxcAAAAJ",
   "scholar_name": "Linyi Yang",
   "source_backend": "direct-html",
-  "updated": "2026-12-23T08:00:16Z",
+  "updated": "2026-12-26T08:00:17Z",
   "user_id": "go3sFxcAAAAJ"
 }
