@@ -1,7 +1,7 @@
 {
-  "citedby": 15213,
-  "citedby5y": 15057,
-  "fetched_at": "2026-12-26T08:00:17Z",
+  "citedby": 15249,
+  "citedby5y": 15090,
+  "fetched_at": "2026-12-27T08:00:19Z",
   "hindex": 35,
   "hindex5y": 35,
   "i10index": 55,
@@ -30,7 +30,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:1yQoGdGgb4wC": {
-      "num_citations": 175,
+      "num_citations": 176,
       "title": "DeepReview: Improving LLM-based Paper Review with Human-like Deep Thinking Process",
       "year": 2025
     },
@@ -40,7 +40,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:3s1wT3WcHBgC": {
-      "num_citations": 691,
+      "num_citations": 692,
       "title": "Fast-detectgpt: Efficient zero-shot detection of machine-generated text via conditional probability curvature",
       "year": 2024
     },
@@ -60,12 +60,12 @@
       "year": 2017
     },
     "go3sFxcAAAAJ:4fKUyHm3Qg0C": {
-      "num_citations": 228,
+      "num_citations": 229,
       "title": "CycleResearcher: Improving Automated Research via Automated Review",
       "year": 2025
     },
     "go3sFxcAAAAJ:4hFrxpcac9AC": {
-      "num_citations": 17,
+      "num_citations": 18,
       "title": "AMA: Adaptive Memory via Multi-Agent Collaboration",
       "year": 2026
     },
@@ -95,7 +95,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:DUooU5lO8OsC": {
-      "num_citations": 386,
+      "num_citations": 389,
       "title": "Culturellm: Incorporating cultural differences into large language models",
       "year": 2024
     },
@@ -120,7 +120,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:ILKRHgRFtOwC": {
-      "num_citations": 223,
+      "num_citations": 224,
       "title": "Memento: Fine-tuning llm agents without fine-tuning llms",
       "year": 2025
     },
@@ -135,7 +135,7 @@
       "year": 2022
     },
     "go3sFxcAAAAJ:J_g5lzvAfSwC": {
-      "num_citations": 432,
+      "num_citations": 433,
       "title": "On the robustness of chatgpt: An adversarial and out-of-distribution perspective",
       "year": 2023
     },
@@ -169,7 +169,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:OTTXONDVkokC": {
-      "num_citations": 3,
+      "num_citations": 4,
       "title": "ReviewGuard: Aligning LLM-Assisted Peer Review with Long-Term Scientific Impact",
       "year": 2026
     },
@@ -189,7 +189,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:RGFaLdJalmkC": {
-      "num_citations": 609,
+      "num_citations": 611,
       "title": "Promptbench: Towards evaluating the robustness of large language models on adversarial prompts",
       "year": 2023
     },
@@ -199,7 +199,7 @@
       "year": 2023
     },
     "go3sFxcAAAAJ:Ri6SYOTghG4C": {
-      "num_citations": 13,
+      "num_citations": 14,
       "title": "Jailbreaking Attacks vs. Content Safety Filters: How Far Are We in the LLM Safety Arms Race?",
       "year": 2026
     },
@@ -219,7 +219,7 @@
       "year": 2023
     },
     "go3sFxcAAAAJ:TFP_iSt0sucC": {
-      "num_citations": 523,
+      "num_citations": 525,
       "title": "PandaLM: An Automatic Evaluation Benchmark for LLM Instruction Tuning Optimization",
       "year": 2024
     },
@@ -279,12 +279,12 @@
       "year": 2023
     },
     "go3sFxcAAAAJ:_axFR9aDTf0C": {
-      "num_citations": 14,
+      "num_citations": 15,
       "title": "XRDMatch: a semi-supervised learning framework to efficiently discover room temperature lithium superionic conductors",
       "year": 2024
     },
     "go3sFxcAAAAJ:_xSYboBqXhAC": {
-      "num_citations": 110,
+      "num_citations": 111,
       "title": "LLMs with Chain-of-Thought are Non-Causal Reasoners",
       "year": 2025
     },
@@ -309,7 +309,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:dfsIfKJdRG4C": {
-      "num_citations": 7540,
+      "num_citations": 7555,
       "title": "A survey on evaluation of large language models",
       "year": 2023
     },
@@ -399,12 +399,12 @@
       "year": 2024
     },
     "go3sFxcAAAAJ:uWQEDVKXjbEC": {
-      "num_citations": 152,
+      "num_citations": 154,
       "title": "CulturePark: Boosting Cross-cultural Understanding in Large Language Models",
       "year": 2024
     },
     "go3sFxcAAAAJ:u_35RYKgDlwC": {
-      "num_citations": 59,
+      "num_citations": 60,
       "title": "Out-of-Distribution Generalization in Natural Language Processing: Past, Present, and Future",
       "year": 2023
     },
@@ -424,7 +424,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:zLWjf1WUPmwC": {
-      "num_citations": 228,
+      "num_citations": 229,
       "title": "Deep research agents: A systematic examination and roadmap",
       "year": 2025
     },
@@ -442,6 +442,6 @@
   "scholar_id": "go3sFxcAAAAJ",
   "scholar_name": "Linyi Yang",
   "source_backend": "direct-html",
-  "updated": "2026-12-26T08:00:17Z",
+  "updated": "2026-12-27T08:00:19Z",
   "user_id": "go3sFxcAAAAJ"
 }
