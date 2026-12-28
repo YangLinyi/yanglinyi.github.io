@@ -1,8 +1,8 @@
 {
-  "citedby": 15249,
-  "citedby5y": 15090,
-  "fetched_at": "2026-12-27T08:00:19Z",
-  "hindex": 35,
+  "citedby": 15266,
+  "citedby5y": 15106,
+  "fetched_at": "2026-12-28T08:00:18Z",
+  "hindex": 36,
   "hindex5y": 35,
   "i10index": 55,
   "i10index5y": 54,
@@ -30,7 +30,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:1yQoGdGgb4wC": {
-      "num_citations": 176,
+      "num_citations": 177,
       "title": "DeepReview: Improving LLM-based Paper Review with Human-like Deep Thinking Process",
       "year": 2025
     },
@@ -40,7 +40,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:3s1wT3WcHBgC": {
-      "num_citations": 692,
+      "num_citations": 698,
       "title": "Fast-detectgpt: Efficient zero-shot detection of machine-generated text via conditional probability curvature",
       "year": 2024
     },
@@ -120,7 +120,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:ILKRHgRFtOwC": {
-      "num_citations": 224,
+      "num_citations": 226,
       "title": "Memento: Fine-tuning llm agents without fine-tuning llms",
       "year": 2025
     },
@@ -140,13 +140,9 @@
       "year": 2023
     },
     "go3sFxcAAAAJ:JoZmwDi-zQgC": {
-      "num_citations": 35,
+      "num_citations": 36,
       "title": "An Empirical Analysis of Uncertainty in Large Language Model Evaluations",
       "year": 2025
-    },
-    "go3sFxcAAAAJ:KbBQZpvPDL4C": {
-      "num_citations": 5,
-      "title": "How likely do llms with cot mimic human reasoning?, 2024"
     },
     "go3sFxcAAAAJ:L8Ckcad2t8MC": {
       "num_citations": 52,
@@ -189,7 +185,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:RGFaLdJalmkC": {
-      "num_citations": 611,
+      "num_citations": 612,
       "title": "Promptbench: Towards evaluating the robustness of large language models on adversarial prompts",
       "year": 2023
     },
@@ -284,7 +280,7 @@
       "year": 2024
     },
     "go3sFxcAAAAJ:_xSYboBqXhAC": {
-      "num_citations": 111,
+      "num_citations": 115,
       "title": "LLMs with Chain-of-Thought are Non-Causal Reasoners",
       "year": 2025
     },
@@ -309,7 +305,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:dfsIfKJdRG4C": {
-      "num_citations": 7555,
+      "num_citations": 7565,
       "title": "A survey on evaluation of large language models",
       "year": 2023
     },
@@ -379,7 +375,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:t7zJ5fGR-2UC": {
-      "num_citations": 517,
+      "num_citations": 521,
       "title": "Survey on Factuality in Large Language Models",
       "year": 2025
     },
@@ -413,18 +409,13 @@
       "title": "Locking Down the Finetuned LLMs Safety",
       "year": 2024
     },
-    "go3sFxcAAAAJ:yMeIxYmEMEAC": {
-      "num_citations": 8,
-      "title": "Collective intelligence: On the promise and reality of multi-agent systems for ai-driven scientific discovery",
-      "year": 2025
-    },
     "go3sFxcAAAAJ:yqoGN6RLRZoC": {
       "num_citations": 0,
       "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
       "year": 2026
     },
     "go3sFxcAAAAJ:zLWjf1WUPmwC": {
-      "num_citations": 229,
+      "num_citations": 230,
       "title": "Deep research agents: A systematic examination and roadmap",
       "year": 2025
     },
@@ -442,6 +433,6 @@
   "scholar_id": "go3sFxcAAAAJ",
   "scholar_name": "Linyi Yang",
   "source_backend": "direct-html",
-  "updated": "2026-12-27T08:00:19Z",
+  "updated": "2026-12-28T08:00:18Z",
   "user_id": "go3sFxcAAAAJ"
 }
