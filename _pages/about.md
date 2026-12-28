@@ -70,8 +70,6 @@ If you are looking for research positions, please do not hesitate to contact me 
 
 - Research Assistants:
 
-  Dingying Liu (Sydney University 多伦多大学/悉尼大学)
-
   Lam Nguyen (Tsinghua University (Shenzhen) 清华大学（深圳）)
 
   Hanlin Song (South China University of Technology 华南理工大学)
