@@ -1,7 +1,7 @@
 {
-  "citedby": 15266,
-  "citedby5y": 15106,
-  "fetched_at": "2026-12-28T08:00:18Z",
+  "citedby": 15271,
+  "citedby5y": 15110,
+  "fetched_at": "2026-12-31T01:10:48Z",
   "hindex": 36,
   "hindex5y": 35,
   "i10index": 55,
@@ -40,7 +40,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:3s1wT3WcHBgC": {
-      "num_citations": 698,
+      "num_citations": 701,
       "title": "Fast-detectgpt: Efficient zero-shot detection of machine-generated text via conditional probability curvature",
       "year": 2024
     },
@@ -180,7 +180,7 @@
       "year": 2021
     },
     "go3sFxcAAAAJ:QYdC8u9Cj1oC": {
-      "num_citations": 141,
+      "num_citations": 142,
       "title": "Rema: Learning to meta-think for LLMs with multi-agent reinforcement learning",
       "year": 2026
     },
@@ -215,7 +215,7 @@
       "year": 2023
     },
     "go3sFxcAAAAJ:TFP_iSt0sucC": {
-      "num_citations": 525,
+      "num_citations": 526,
       "title": "PandaLM: An Automatic Evaluation Benchmark for LLM Instruction Tuning Optimization",
       "year": 2024
     },
@@ -305,7 +305,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:dfsIfKJdRG4C": {
-      "num_citations": 7565,
+      "num_citations": 7566,
       "title": "A survey on evaluation of large language models",
       "year": 2023
     },
@@ -375,7 +375,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:t7zJ5fGR-2UC": {
-      "num_citations": 521,
+      "num_citations": 519,
       "title": "Survey on Factuality in Large Language Models",
       "year": 2025
     },
@@ -390,7 +390,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:u9iWguZQMMsC": {
-      "num_citations": 316,
+      "num_citations": 317,
       "title": "Mage: Machine-generated text detection in the wild",
       "year": 2024
     },
@@ -433,6 +433,6 @@
   "scholar_id": "go3sFxcAAAAJ",
   "scholar_name": "Linyi Yang",
   "source_backend": "direct-html",
-  "updated": "2026-12-28T08:00:18Z",
+  "updated": "2026-12-31T01:10:48Z",
   "user_id": "go3sFxcAAAAJ"
 }
