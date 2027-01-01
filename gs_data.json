@@ -1,7 +1,7 @@
 {
-  "citedby": 15271,
-  "citedby5y": 15110,
-  "fetched_at": "2026-12-31T01:10:48Z",
+  "citedby": 15302,
+  "citedby5y": 15062,
+  "fetched_at": "2027-01-01T14:00:35Z",
   "hindex": 36,
   "hindex5y": 35,
   "i10index": 55,
@@ -20,7 +20,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:08ZZubdj9fEC": {
-      "num_citations": 124,
+      "num_citations": 123,
       "title": "OpenR: An Open Source Framework for Advanced Reasoning with Large Language Models",
       "year": 2024
     },
@@ -30,7 +30,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:1yQoGdGgb4wC": {
-      "num_citations": 177,
+      "num_citations": 179,
       "title": "DeepReview: Improving LLM-based Paper Review with Human-like Deep Thinking Process",
       "year": 2025
     },
@@ -40,7 +40,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:3s1wT3WcHBgC": {
-      "num_citations": 701,
+      "num_citations": 706,
       "title": "Fast-detectgpt: Efficient zero-shot detection of machine-generated text via conditional probability curvature",
       "year": 2024
     },
@@ -60,7 +60,7 @@
       "year": 2017
     },
     "go3sFxcAAAAJ:4fKUyHm3Qg0C": {
-      "num_citations": 229,
+      "num_citations": 230,
       "title": "CycleResearcher: Improving Automated Research via Automated Review",
       "year": 2025
     },
@@ -80,7 +80,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:9vf0nzSNQJEC": {
-      "num_citations": 49,
+      "num_citations": 50,
       "title": "Cofca: A Step-Wise Counterfactual Multi-hop QA benchmark",
       "year": 2025
     },
@@ -95,7 +95,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:DUooU5lO8OsC": {
-      "num_citations": 389,
+      "num_citations": 390,
       "title": "Culturellm: Incorporating cultural differences into large language models",
       "year": 2024
     },
@@ -120,7 +120,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:ILKRHgRFtOwC": {
-      "num_citations": 226,
+      "num_citations": 227,
       "title": "Memento: Fine-tuning llm agents without fine-tuning llms",
       "year": 2025
     },
@@ -135,7 +135,7 @@
       "year": 2022
     },
     "go3sFxcAAAAJ:J_g5lzvAfSwC": {
-      "num_citations": 433,
+      "num_citations": 434,
       "title": "On the robustness of chatgpt: An adversarial and out-of-distribution perspective",
       "year": 2023
     },
@@ -155,7 +155,7 @@
       "year": 2023
     },
     "go3sFxcAAAAJ:ODE9OILHJdcC": {
-      "num_citations": 6,
+      "num_citations": 7,
       "title": "Mechanist: Ai as a scientific instrument for discovering the mechanisms of intelligence",
       "year": 2026
     },
@@ -185,7 +185,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:RGFaLdJalmkC": {
-      "num_citations": 612,
+      "num_citations": 611,
       "title": "Promptbench: Towards evaluating the robustness of large language models on adversarial prompts",
       "year": 2023
     },
@@ -200,7 +200,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:S16KYo8Pm5AC": {
-      "num_citations": 5,
+      "num_citations": 6,
       "title": "Anchored Supervised Fine-Tuning",
       "year": 2026
     },
@@ -215,7 +215,7 @@
       "year": 2023
     },
     "go3sFxcAAAAJ:TFP_iSt0sucC": {
-      "num_citations": 526,
+      "num_citations": 527,
       "title": "PandaLM: An Automatic Evaluation Benchmark for LLM Instruction Tuning Optimization",
       "year": 2024
     },
@@ -235,7 +235,7 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:WA5NYHcadZ8C": {
-      "num_citations": 300,
+      "num_citations": 301,
       "title": "Detoxifying Large Language Models via Knowledge Editing",
       "year": 2024
     },
@@ -305,12 +305,12 @@
       "year": 2025
     },
     "go3sFxcAAAAJ:dfsIfKJdRG4C": {
-      "num_citations": 7566,
+      "num_citations": 7578,
       "title": "A survey on evaluation of large language models",
       "year": 2023
     },
     "go3sFxcAAAAJ:dhFuZR0502QC": {
-      "num_citations": 86,
+      "num_citations": 87,
       "title": "NumHTML: Numeric-Oriented Hierarchical Transformer Model for Multi-task Financial Forecasting",
       "year": 2022
     },
@@ -340,12 +340,12 @@
       "year": 2022
     },
     "go3sFxcAAAAJ:kh2fBNsKQNwC": {
-      "num_citations": 13,
+      "num_citations": 14,
       "title": "CreativeBench: Benchmarking and Enhancing Machine Creativity via Self-Evolving Challenges",
       "year": 2026
     },
     "go3sFxcAAAAJ:lSLTfruPkqcC": {
-      "num_citations": 12,
+      "num_citations": 13,
       "title": "Graph-Based Video-Language Learning with Multi-Grained Audio-Visual Alignment",
       "year": 2023
     },
@@ -360,7 +360,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:qUcmZB5y_30C": {
-      "num_citations": 259,
+      "num_citations": 258,
       "title": "USB: A Unified Semi-supervised Learning Benchmark for Classification",
       "year": 2022
     },
@@ -375,7 +375,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:t7zJ5fGR-2UC": {
-      "num_citations": 519,
+      "num_citations": 518,
       "title": "Survey on Factuality in Large Language Models",
       "year": 2025
     },
@@ -390,12 +390,12 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:u9iWguZQMMsC": {
-      "num_citations": 317,
+      "num_citations": 318,
       "title": "Mage: Machine-generated text detection in the wild",
       "year": 2024
     },
     "go3sFxcAAAAJ:uWQEDVKXjbEC": {
-      "num_citations": 154,
+      "num_citations": 156,
       "title": "CulturePark: Boosting Cross-cultural Understanding in Large Language Models",
       "year": 2024
     },
@@ -415,7 +415,7 @@
       "year": 2026
     },
     "go3sFxcAAAAJ:zLWjf1WUPmwC": {
-      "num_citations": 230,
+      "num_citations": 231,
       "title": "Deep research agents: A systematic examination and roadmap",
       "year": 2025
     },
@@ -433,6 +433,6 @@
   "scholar_id": "go3sFxcAAAAJ",
   "scholar_name": "Linyi Yang",
   "source_backend": "direct-html",
-  "updated": "2026-12-31T01:10:48Z",
+  "updated": "2027-01-01T14:00:35Z",
   "user_id": "go3sFxcAAAAJ"
 }
